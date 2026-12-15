@@ -17,6 +17,7 @@ Sechs Stationen wie am Fließband, plus eine tägliche Trend-Station davor. Jede
 
 Regeln, die immer gelten:
 - Keine ElevenLabs-Credits ohne Bens OK zum fertigen Entwurf.
+- Höchstens 1–2 fertige Videos pro Tag. Die Trend-Recherche am Morgen liefert nur Ideen und baut nichts.
 - Nichts posten oder veröffentlichen; Ben lädt selbst hoch.
 - Ben schreibt Deutsch; Video-Texte englisch (Kanal QuietGrind).
 - Haltepunkte für Ben: nach Station 1 und nach Station 5. Dazwischen durchlaufen lassen.
