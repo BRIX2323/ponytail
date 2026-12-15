@@ -4,7 +4,9 @@ description: Bens Content-Fabrik für TikTok-Kurzvideos. Nutzen, wenn ein neues 
 ---
 # Content-Fabrik
 
-Sechs Stationen wie am Fließband. Jede Station ist ein Agent in `.claude/agents/`:
+Sechs Stationen wie am Fließband, plus eine tägliche Trend-Station davor. Jede Station ist ein Agent in `.claude/agents/`:
+
+0. **fabrik-trends**: läuft jeden Morgen 6:57 (Berlin) automatisch, 5–10 Ideen → Ben gibt frei → weiter an fabrik-skript
 
 1. **fabrik-ideen**: 3 Ideen → Ben wählt (oder Empfehlung nehmen, wenn Ben „mach einfach“ sagt)
 2. **fabrik-skript**: Hooks, Skript, Storyboard, Caption → Ben kurz zeigen
